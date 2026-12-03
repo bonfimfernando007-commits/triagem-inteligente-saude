@@ -1,0 +1,123 @@
+{
+  "dados": "1500 relatos sintéticos, rótulos didáticos",
+  "divisao": {
+    "treino": 1050,
+    "validacao": 225,
+    "teste": 225
+  },
+  "modelos": {
+    "lstm": {
+      "parametros": 43947,
+      "segundos": 4.48,
+      "acuracia_teste": 1.0,
+      "f1_macro": 1.0,
+      "matriz_confusao": [
+        [
+          75,
+          0,
+          0
+        ],
+        [
+          0,
+          75,
+          0
+        ],
+        [
+          0,
+          0,
+          75
+        ]
+      ],
+      "por_classe": {
+        "baixa": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 75.0
+        },
+        "moderada": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 75.0
+        },
+        "alta": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 75.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 225.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 225.0
+        }
+      }
+    },
+    "transformer": {
+      "parametros": 46003,
+      "segundos": 4.61,
+      "acuracia_teste": 1.0,
+      "f1_macro": 1.0,
+      "matriz_confusao": [
+        [
+          75,
+          0,
+          0
+        ],
+        [
+          0,
+          75,
+          0
+        ],
+        [
+          0,
+          0,
+          75
+        ]
+      ],
+      "por_classe": {
+        "baixa": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 75.0
+        },
+        "moderada": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 75.0
+        },
+        "alta": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 75.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 225.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 225.0
+        }
+      }
+    }
+  },
+  "aviso": "Resultados sintéticos podem ser artificialmente altos: padrões de frases semelhantes."
+}

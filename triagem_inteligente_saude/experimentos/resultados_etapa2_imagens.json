@@ -1,0 +1,70 @@
+{
+  "base": "PneumoniaMNIST",
+  "modelos": {
+    "mlp": {
+      "acuracia": 0.8092948717948718,
+      "recall_pneumonia": 0.9897435897435898,
+      "precisao_classes": [
+        0.967479674796748,
+        0.7704590818363274
+      ],
+      "recall_classes": [
+        0.5085470085470085,
+        0.9897435897435898
+      ],
+      "f1_classes": [
+        0.6666666666666666,
+        0.8664421997755332
+      ],
+      "f1_macro": 0.7665544332210998,
+      "auc": 0.91385053692746,
+      "matriz_confusao": [
+        [
+          119,
+          115
+        ],
+        [
+          4,
+          386
+        ]
+      ],
+      "limiar": 0.5,
+      "parametros": 50305,
+      "segundos": 2.32,
+      "acuracia_validacao": 0.9465649127960205
+    },
+    "cnn": {
+      "acuracia": 0.8397435897435898,
+      "recall_pneumonia": 0.8076923076923077,
+      "precisao_classes": [
+        0.7359154929577465,
+        0.9264705882352942
+      ],
+      "recall_classes": [
+        0.8931623931623932,
+        0.8076923076923077
+      ],
+      "f1_classes": [
+        0.806949806949807,
+        0.863013698630137
+      ],
+      "f1_macro": 0.834981752789972,
+      "auc": 0.9267367959675652,
+      "matriz_confusao": [
+        [
+          209,
+          25
+        ],
+        [
+          75,
+          315
+        ]
+      ],
+      "limiar": 0.5,
+      "parametros": 55041,
+      "segundos": 6.02,
+      "acuracia_validacao": 0.9541984796524048
+    }
+  },
+  "nota": "Pesquisa acadêmica, sem validação clínica"
+}

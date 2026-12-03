@@ -1,0 +1,67 @@
+{
+  "dataset": "2400 exemplos 100% sintéticos; rótulos matemáticos não clínicos",
+  "tamanho_treino": 1680,
+  "tamanho_validacao": 360,
+  "tamanho_teste": 360,
+  "experimentos": [
+    {
+      "ativacao": "sigmoide",
+      "parametros": 195,
+      "acuracia_treino": 0.9922619047619048,
+      "acuracia_validacao": 0.9861111111111112,
+      "perda_validacao": 0.10367454994795063
+    },
+    {
+      "ativacao": "tanh",
+      "parametros": 195,
+      "acuracia_treino": 0.9970238095238095,
+      "acuracia_validacao": 0.9944444444444445,
+      "perda_validacao": 0.04092874086061038
+    },
+    {
+      "ativacao": "relu",
+      "parametros": 195,
+      "acuracia_treino": 0.9970238095238095,
+      "acuracia_validacao": 0.9833333333333333,
+      "perda_validacao": 0.046262109543599335
+    }
+  ],
+  "ativacao_escolhida": "tanh",
+  "teste_final": {
+    "acuracia": 0.9888888888888889,
+    "precisao_por_classe": [
+      1.0,
+      0.9787234042553191,
+      0.9921875
+    ],
+    "recall_por_classe": [
+      0.978494623655914,
+      0.9928057553956835,
+      0.9921875
+    ],
+    "f1_por_classe": [
+      0.9891304347826088,
+      0.9857142857142858,
+      0.9921875
+    ],
+    "f1_macro": 0.9890107401656315,
+    "matriz_confusao": [
+      [
+        91,
+        2,
+        0
+      ],
+      [
+        0,
+        138,
+        1
+      ],
+      [
+        0,
+        1,
+        127
+      ]
+    ]
+  },
+  "aviso": "Não usar com pacientes ou como protocolo clínico."
+}

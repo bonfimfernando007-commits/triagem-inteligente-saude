@@ -1,0 +1,59 @@
+{
+  "base": "PneumoniaMNIST",
+  "amostra_treino": 600,
+  "amostra_validacao": 150,
+  "estrategias": {
+    "zero": {
+      "acuracia_validacao": 0.7733333110809326,
+      "perda_validacao": 0.6599507927894592,
+      "tempo_segundos": 38.11,
+      "parametros_totais": 411489,
+      "parametros_treinaveis": 397409
+    },
+    "congelado": {
+      "acuracia_validacao": 0.8866666555404663,
+      "perda_validacao": 0.2909443974494934,
+      "tempo_segundos": 7.78,
+      "parametros_totais": 411489,
+      "parametros_treinaveis": 1281
+    },
+    "finetuning": {
+      "acuracia_validacao": 0.9200000166893005,
+      "perda_validacao": 0.17810502648353577,
+      "tempo_segundos": 8.07,
+      "parametros_totais": 411489,
+      "parametros_treinaveis": 222929
+    }
+  },
+  "escolhido_por_validacao": "finetuning",
+  "teste_final": {
+    "acuracia": 0.782051282051282,
+    "recall_pneumonia": 0.9743589743589743,
+    "precisao_classes": [
+      0.9152542372881356,
+      0.7509881422924901
+    ],
+    "recall_classes": [
+      0.46153846153846156,
+      0.9743589743589743
+    ],
+    "f1_classes": [
+      0.6136363636363636,
+      0.8482142857142857
+    ],
+    "f1_macro": 0.7309253246753247,
+    "auc": 0.9218825334209949,
+    "matriz_confusao": [
+      [
+        108,
+        126
+      ],
+      [
+        10,
+        380
+      ]
+    ],
+    "limiar": 0.5
+  },
+  "aviso": "Sem validação clínica."
+}
